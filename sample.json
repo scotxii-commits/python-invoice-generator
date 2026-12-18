@@ -1,0 +1,1 @@
+{"buyer":"Sample Client","currency":"USD","discount_percent":10,"invoice_number":"DEMO-001","items":[{"description":"Excel cleanup sample","quantity":1,"unit_price":25},{"description":"Catalogue rows checked","quantity":100,"unit_price":0.2}],"seller":"Mohammed Abdelsalam","tax_percent":16}
